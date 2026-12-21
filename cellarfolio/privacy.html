@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Cellarfolio</title>
+<style>
+:root{color-scheme:light dark}
+body{margin:0 auto;padding:32px 20px 64px;max-width:760px;
+ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1{font-size:26px;margin:0 0 4px} h2{font-size:18px;margin:28px 0 8px}
+.sub{color:#777;margin:0 0 28px;font-size:14px}
+ul{padding-left:20px} li{margin:4px 0}
+a{color:#2563eb} code{background:#8881;padding:1px 5px;border-radius:4px}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid #8883;color:#777;font-size:13px}
+</style></head><body>
+<h1>Privacy Policy</h1>
+<p class="sub">Cellarfolio · updated December 19, 2026</p>
+<!-- [VERIFY] before deploy: confirm vs the shipped build and store/asc.json. Spec docs/app-gia-cao/app58/V3-PLAN.md (REQ-01, REQ-14, REQ-15, REQ-26, data table, DEC-05). -->
+<p><strong>Cellarfolio</strong> helps you track the wine bottles in your cellar, where each one is stored and what you thought of it. This page says plainly what the app touches and what it does not.</p>
+<h2>Data collected: none</h2>
+<p><strong>No data collected.</strong> Cellarfolio has no server and no account that holds your content. There are no third-party SDKs, analytics, ads or tracking tools. We do not collect, receive or sell your personal information. <!-- [VERIFY] Instruments / proxy audit: zero network calls (plan REQ-26). --></p>
+<h2>Data that stays on your iPhone</h2>
+<ul>
+<li>Your bottles (producer, wine, vintage, size, quantity), racks and bins, tasting notes and history</li>
+<li>Photos of wine labels, stored in the app's private storage</li>
+<li>App settings and your purchase status (cached from Apple)</li>
+<li>Simple on-device counters used to improve how the app feels to you (for example time to add a first bottle). They stay on your phone unless you tap <strong>Share diagnostics</strong>.</li>
+</ul>
+<p>Label text suggestions (producer and vintage) are generated on the device with Apple's Vision framework. If you use iCloud Backup, iOS may include the app's data in your own device backup; that is controlled by you and Apple, not by us. <!-- [VERIFY] confirm whether the app data is excluded from backup (plan relies on system iCloud Backup for 1.0). --></p>
+<h2>Camera and photos</h2>
+<ul>
+<li><strong>Camera:</strong> used to photograph wine labels and to scan the QR labels you print for your bins. It is requested only when you first use it. If you decline, you can type a bin code by hand.</li>
+<li><strong>Photo library:</strong> you can choose label photos with the iOS photo picker; only the photos you pick are shared with the app. <!-- [VERIFY] confirm PhotosPicker only and no NSPhotoLibraryUsageDescription. --></li>
+</ul>
+<h2>Share diagnostics (optional)</h2>
+<p>Tapping <strong>Share diagnostics</strong> opens the iOS share sheet with a small file of counters. Nothing is sent unless you choose where to send it. <!-- [VERIFY] confirm this button exists in 1.0 (REQ-26 is P1). --></p>
+<h2>Notifications</h2>
+<p>If you start a free trial, Cellarfolio can ask permission to schedule <strong>one local reminder</strong> around day 5, before the trial ends. It is created by your iPhone; nothing is sent from a server. You can decline, and you can turn it off in iOS Settings.</p>
+<h2>Sign in with Apple (optional)</h2>
+<p>Optional, in Settings. If you sign in, Apple's identifier is stored in the iOS Keychain on your phone only; nothing leaves your iPhone. Tap <strong>Remove</strong> to delete it. To revoke the connection, go to iPhone Settings &gt; your name &gt; Sign-In &amp; Security &gt; Sign in with Apple.</p>
+<h2>Purchases</h2>
+<p>Cellarfolio Plus is an optional subscription (yearly or monthly) through Apple. Payment is handled entirely by Apple; we never see your card details.</p>
+<h2>Exports and sharing</h2>
+<p>CSV files, printable bin labels and share links go through iOS (share sheet, AirPrint) to where you choose. We do not receive them.</p>
+<h2>Age and children</h2>
+<p>Cellarfolio is about wine, a product for adults of legal drinking age, and is not directed at children. It does not sell alcohol and does not deliver it. We do not knowingly collect personal information from anyone. <!-- [VERIFY] App Store age rating for alcohol references. --></p>
+<h2>Your rights and deleting data</h2>
+<p>Because we hold no data on a server, there is nothing for us to export or erase on our side. You can export your cellar to CSV at any time, and deleting the app removes everything it stored on this phone. <!-- [VERIFY] is there an in-app Delete all data? Plan does not list one. --></p>
+<h2>Contact</h2>
+<p>Questions: <a href="mailto:vlkduy@gmail.com">vlkduy@gmail.com</a>. We reply within 5 business days.</p>
+<h2>Changes</h2>
+<p>If this policy changes, we update this page and the date at the top.</p>
+<h2 id="app-store-privacy-labels">App Store privacy labels</h2>
+<p>Planned answers for App Store Connect (target: <strong>Data Not Collected</strong>).</p>
+<table>
+<tr><th align="left">Data type</th><th align="left">Collected?</th><th align="left">Notes</th></tr>
+<tr><td>Contact info</td><td>No</td><td>Sign in with Apple identifier stays in the on-device Keychain</td></tr>
+<tr><td>Photos or videos</td><td>No</td><td>Label photos stay on the device</td></tr>
+<tr><td>User content (notes, inventory)</td><td>No</td><td>Stored locally; leaves only when you export or share</td></tr>
+<tr><td>Location</td><td>No</td><td>Not used</td></tr>
+<tr><td>Identifiers</td><td>No</td><td>No analytics or advertising SDK</td></tr>
+<tr><td>Purchases</td><td>No</td><td>Handled by Apple</td></tr>
+<tr><td>Usage data and diagnostics</td><td>No</td><td>Counters stay on the device unless you share them</td></tr>
+<tr><td>Tracking</td><td>No</td><td>No tracking domains</td></tr>
+</table>
+<footer>Duy Vo · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></footer>
+</body></html>
