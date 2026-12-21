@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Waydays</title>
+<style>
+:root{color-scheme:light dark}
+body{margin:0 auto;padding:32px 20px 64px;max-width:760px;
+ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1{font-size:26px;margin:0 0 4px} h2{font-size:18px;margin:28px 0 8px}
+.sub{color:#777;margin:0 0 28px;font-size:14px}
+ul{padding-left:20px} li{margin:4px 0}
+a{color:#72513E} code{background:#8881;padding:1px 5px;border-radius:4px}
+.note{border-left:3px solid #72513E;padding:8px 14px;background:#72513E14}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid #8883;color:#777;font-size:13px}
+</style></head><body>
+<h1>Privacy Policy</h1>
+<p class="sub">Waydays · updated December 6, 2026</p>
+<!-- source: seed docs/idea-tong-0412/top30/PLAN-V2/stay-folio.md §3 §5 §7 §8 (V3-PLAN app62 not on origin/main 06/12). App repo not built yet: [VERIFY] every claim against Info.plist / PrivacyInfo.xcprivacy / SDK list + network capture before deploy (legal-ip: only real behaviour). -->
+<p><strong>Waydays</strong> helps you log the days you spend in each place, count them under a rule you choose, and keep the receipts and documents that go with each trip. Everything you enter is kept on your iPhone. This page says plainly what the app touches and what it does not.</p>
+<p class="note"><strong>Data Not Collected.</strong> We, the developer, do not collect any data from this app. Your trips and documents are processed and stored on your device.</p>
+<h2>Data that stays on your phone</h2>
+<ul>
+<li>Trips: places, arrival and departure dates, time zones, status (actual or planned), source notes and the history of your edits</li>
+<li>Day counters: the window, threshold and counting rule you set, and saved report snapshots</li>
+<li>Evidence: photos, scans and PDFs you add (for example travel or lodging receipts), the text the app reads from them, and the dates you confirm</li>
+<li>Evidence packets and CSV timelines you create, including the parts you chose to hide</li>
+<li>Settings, app lock and your purchase status (cached on this phone)</li>
+</ul>
+<h2>On-device processing</h2>
+<p>Reading text and dates from your documents (OCR) uses Apple's frameworks <strong>on your iPhone</strong>. Building PDF packets and hiding (redacting) parts of pages also happens on your iPhone. The app has no server and does not upload your documents for processing.</p>
+<h2>What the app does not use</h2>
+<ul>
+<li><strong>No location.</strong> Waydays does not use Location Services. Days are counted only from dates you enter or confirm.</li>
+<li><strong>No account.</strong> There is no sign-in and no profile on a server.</li>
+<li><strong>No advertising, analytics or tracking.</strong> There are no ad, analytics or tracking tools in the app, and we do not track you across other apps or websites.</li>
+</ul>
+<h2>When data leaves your phone</h2>
+<ul>
+<li><strong>Only when you share.</strong> A CSV timeline, backup file or evidence packet leaves your phone only when you send it yourself through the iOS share sheet (for example to your accountant or adviser). Check what you share; once sent, it is in the hands of whoever receives it.</li>
+<li><strong>Purchases.</strong> Subscriptions are sold and charged by Apple through the App Store; we never see your card details. The app asks Apple which plan is active on your device.</li>
+<li><strong>iCloud backup.</strong> If iCloud Backup is on for your iPhone, iOS may include the app's data in your own backup. That backup belongs to your Apple account; we cannot access it.</li>
+</ul>
+<h2>Camera and photos</h2>
+<p>The camera and photo picker are used only when you choose to add a document. The app reads only the items you pick.</p>
+<h2>Notifications</h2>
+<p>Review and threshold reminders are off by default. If you turn them on, they are scheduled on your iPhone from the dates you entered; no push server is involved.</p>
+<h2>Children</h2><p>Waydays is not directed at children under 13, and we do not knowingly collect personal information from anyone, of any age.</p>
+<h2>Your rights</h2><p>You can edit or delete any trip, document or packet in the app, export your data, or delete the app to remove everything it stored on this phone. We hold no copy of your data on a server, so there is nothing for us to delete or hand over.</p>
+<h2>App Store privacy labels</h2>
+<p>Planned answers for App Store Connect, matching the privacy manifest staging (<code>NSPrivacyTracking</code> = false, <code>NSPrivacyCollectedDataTypes</code> empty). Declared only after the pre-release audit.</p>
+<table>
+<tr><th align="left">Data type</th><th align="left">Linked to you</th><th align="left">Used for tracking</th><th align="left">Purposes</th></tr>
+<tr><td>Data Not Collected</td><td>No</td><td>No</td><td>None</td></tr>
+</table>
+<p>[VERIFY: This page says there is no sign-in, but V3-PLAN REQ-10 plans optional Sign in with Apple (Keychain, Sign out, Delete account) and staging says no account; confirm which ships in 1.0 and fix legal if SIWA ships. Also confirm NSCameraUsageDescription matches the camera-or-picker wording. Binary audit pending.]</p>
+<h2>Contact</h2><p>Questions or data requests: <a href="mailto:vlkduy@gmail.com">vlkduy@gmail.com</a>. We reply within 5 business days.</p>
+<h2>Changes</h2><p>If this policy changes, we update this page and the date at the top.</p>
+<footer>Duy Vo · <a href="terms.html">Terms of Use</a> · <a href="disclaimer.html">Disclaimer</a></footer>
+</body></html>
