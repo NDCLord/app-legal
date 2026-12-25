@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Garmentfolio</title>
+<style>
+:root{color-scheme:light dark}
+body{margin:0 auto;padding:32px 20px 64px;max-width:760px;
+ font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+h1{font-size:26px;margin:0 0 4px} h2{font-size:18px;margin:28px 0 8px}
+.sub{color:#777;margin:0 0 28px;font-size:14px}
+ul{padding-left:20px} li{margin:4px 0}
+a{color:#2563eb} code{background:#8881;padding:1px 5px;border-radius:4px}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid #8883;color:#777;font-size:13px}
+</style></head><body>
+<h1>Privacy Policy</h1>
+<p class="sub">Garmentfolio · draft, December 19, 2026</p>
+<!-- [VERIFY] staging draft from docs/app-gia-cao/app55/V3-PLAN.md. Confirm vs release build. -->
+<p><strong>Garmentfolio: Tech Pack Maker</strong> is a tech pack maker: you edit garment flats, set measurements with dimension lines, import fabric swatches, and export a 5-page PDF with revisions and a changelog, plus 1:1 swatch printing.</p>
+<h2>Data collected: none (target)</h2>
+<p>Your content is stored and processed on your device. There is no server holding it, no cloud AI, no ads, no analytics and no tracking. We do not collect, receive or sell personal information. [VERIFY: declare only after the SDK and network audit.]</p>
+<h2>Data that stays on your phone</h2>
+<ul><li>Projects, flats, measurements, revisions and changelog</li><li>Fabric images you import with the system photo picker (stored in the app sandbox; the picker needs no Photos permission)</li><li>Studio name and optional Sign in with Apple identifier, in the local Keychain</li><li>Purchase status, handled by StoreKit</li></ul>
+<h2>Permissions</h2>
+<ul><li><strong>Photos:</strong> not requested; the system PhotoPicker gives the app only the images you choose.</li></ul>
+<h2>Sharing and export</h2>
+<p>PDFs and zip exports leave the app only when you choose to share them; fabric images appear in them only if you include them. Once you send a file, the recipient's own privacy rules apply.</p>
+<h2>Purchases</h2>
+<p>Garmentfolio: Tech Pack Maker offers an optional subscription through Apple. Payment is handled by Apple; we never see your card details.</p>
+<h2>Children</h2>
+<p>Garmentfolio is not directed at children under 13, and we do not knowingly collect personal information. [VERIFY: age rating decision]</p>
+<h2>Your rights</h2>
+<p>Profile &gt; Delete data removes projects, images and the local profile. [VERIFY: menu path in the release build] Deleting the app removes everything it stored. We hold no server data, so there is nothing to export or erase on our side. Deleting your data does not cancel a subscription (iPhone Settings &gt; Subscriptions).</p>
+<h2>App Store privacy labels</h2>
+<table border="1" cellpadding="6" style="border-collapse:collapse"><tr><th>Data type</th><th>Collected?</th><th>Linked / tracking</th></tr>
+<tr><td>User content (designs, fabric images)</td><td>No (stored on device)</td><td>-</td></tr>
+<tr><td>Identifiers, Usage data, Diagnostics, Location, Contacts</td><td>No</td><td>No tracking</td></tr>
+<tr><td>Purchases</td><td>No (handled by Apple)</td><td>-</td></tr></table>
+<p>Target label: <strong>Data Not Collected</strong> [VERIFY: declare only after the SDK and auth-service audit].</p>
+<h2>Contact</h2><p>Questions: <a href="mailto:">[VERIFY: contact email]</a>.</p>
+<h2>Changes</h2><p>If this policy changes, we update this page and the date at the top.</p>
+<footer>[VERIFY: publisher name] · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></footer>
+</body></html>
